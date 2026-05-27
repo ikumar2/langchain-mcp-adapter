@@ -1,0 +1,15 @@
+[project]
+name = "langchain-mcp-adpater"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp",
+    "langchain",
+    "langchain-openai",
+    "langchain-mcp-adapters",
+    "google-generativeai",
+    "python-dotenv>=1.2.2",
+    "isort>=8.0.1",
+]
